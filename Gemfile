@@ -63,5 +63,5 @@ group :test do
 end
 
 group :development, :test do
-  gem "faker", "~> 3.4"
+  gem "faker", "~> 3.5"
 end
